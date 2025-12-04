@@ -1,0 +1,35 @@
+{
+  "config": {
+    "bankInfo": "",
+    "btcAddress": "",
+    "usdtAddress": "",
+    "cashWalletNumber": "01203720710",
+    "activeTheme": {
+      "id": "purple",
+      "name": "Royal Purple",
+      "primary": "#8b5cf6",
+      "accent": "#a78bfa",
+      "background": "#1e1b4b",
+      "surface": "#312e81",
+      "success": "#10b981",
+      "danger": "#ef4444"
+    },
+    "customThemes": [],
+    "paymentMethods": [
+      {
+        "id": "2",
+        "name": "Vodafone Cash",
+        "type": "EWALLET",
+        "accountDetails": "01203720710",
+        "icon": "phone",
+        "enabled": true,
+        "order": 2,
+        "createdAt": 1764888946664
+      }
+    ]
+  },
+  "users": [],
+  "transactions": [],
+  "conversations": [],
+  "messages": []
+}

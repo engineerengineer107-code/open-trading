@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open trading</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            trade: {
+              bg: 'var(--color-background)',
+              panel: 'var(--color-surface)',
+              surface: 'var(--color-surface)',
+              up: 'var(--color-success)',
+              down: 'var(--color-danger)',
+              accent: 'var(--color-accent)',
+              text: '#e0e0e0',
+              muted: '#808b9f'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      @apply bg-gray-100 text-slate-900 dark:bg-[#0c0e14] dark:text-[#e0e0e0];
+      overflow: auto;
+    }
+
+    /* Professional Scrollbar */
+    ::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+      @apply bg-gray-200 dark:bg-[#181b23];
+    }
+
+    ::-webkit-scrollbar-thumb {
+      @apply bg-gray-400 dark:bg-[#384052];
+      border-radius: 2px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      @apply bg-gray-500 dark:bg-[#4b5563];
+    }
+
+    .chart-grid-line {
+      stroke: #2d3446;
+      stroke-opacity: 0.3;
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
